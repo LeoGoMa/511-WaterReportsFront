@@ -51,7 +51,7 @@ function postJson<T>(path: string, data: unknown) {
 }
 
 export const api = {
-  register: (data: { name: string; email: string; password: string }) =>
+  register: (data: { name: string; email: string; password: string; isNotificationEnabled: boolean }) =>
     postJson<User>('/auth/register', data),
   login: (data: { email: string; password: string }) => postJson<User>('/auth/login', data),
   listReports: () => request<Report[]>('/reports'),

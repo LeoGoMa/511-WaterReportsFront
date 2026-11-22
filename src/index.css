@@ -217,6 +217,23 @@ textarea {
   padding: 8px;
 }
 
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.check input {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  accent-color: var(--brand);
+  flex: none;
+}
+
 .preview {
   max-height: 260px;
   width: auto;

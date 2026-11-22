@@ -22,7 +22,12 @@ export function AuthScreen({ onAuthenticated }: Props) {
     setLoading(true);
     try {
       if (mode === 'register') {
-        await api.register({ name: String(data.get('name')), email, password });
+        await api.register({
+          name: String(data.get('name')),
+          email,
+          password,
+          isNotificationEnabled: data.get('notifications') === 'on',
+        });
       }
       onAuthenticated(await api.login({ email, password }));
     } catch (err) {
@@ -82,7 +87,14 @@ export function AuthScreen({ onAuthenticated }: Props) {
             />
           </label>
 
-          {error ? <p className="alert alert--error" role="alert">{error}</p> : null}
+          {isRegister ? (
+            <label className="check">
+              <input name="notifications" type="checkbox" />
+              <span>Quiero recibir por correo los avisos de nuevas fugas</span>
+            </label>
+          ) : null}
+
+          {error ?<p className="alert alert--error" role="alert">{error}</p> : null}
 
           <button type="submit" className="button button--primary" disabled={loading}>
             {loading ? 'Un momento...' : isRegister ? 'Crear cuenta' : 'Entrar'}
