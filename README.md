@@ -67,3 +67,11 @@ src/
     SeverityBadge.tsx     etiqueta de severidad
   index.css               estilos
 ```
+
+## Como se usa
+
+1. Crea una cuenta en "Registrarme" o entra con tu correo y contrasena.
+2. En "Nuevo reporte" escribe la direccion, que observas, la severidad y tu telefono.
+3. Adjunta una foto de la fuga (maximo 5 MB) y envia el reporte.
+4. En "Reportes" ves todas las fugas con su foto y si ya se resolvieron.
+5. La cuadrilla recibe un correo con los datos y la foto de cada reporte nuevo.
