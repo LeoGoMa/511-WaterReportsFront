@@ -75,3 +75,12 @@ src/
 3. Adjunta una foto de la fuga (maximo 5 MB) y envia el reporte.
 4. En "Reportes" ves todas las fugas con su foto y si ya se resolvieron.
 5. La cuadrilla recibe un correo con los datos y la foto de cada reporte nuevo.
+
+## Pruebas manuales
+
+•⁠  ⁠Registro de usuario nuevo y login con la cuenta creada.
+•⁠  ⁠Login con contrasena incorrecta: muestra "Correo o contrasena incorrectos".
+•⁠  ⁠Reporte sin foto: el navegador no deja enviarlo.
+•⁠  ⁠Reporte con foto: aparece en la lista con la imagen cargada desde S3.
+•⁠  ⁠La sesion sigue abierta al recargar la pagina.
+•⁠  ⁠En celular la pagina se ve completa, sin scroll horizontal.
